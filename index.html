@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preload" href="Montserrat-Regular.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <title>Peraki</title>
+</head>
+    <body>
+        <!--Encabezado-->
+            <nav class="Encabezado">
+                <div class="LogoContainer">
+                    <a href="index.html" class="Logo">
+                    <img src="Resources/perakilogo.png" alt="Logo Peraki">
+                    </a>
+                    <span class="NombreLogo">Peraki</span>
+                </div>
+                <ul class="Menu-Horizontal">
+                    <li><a href="#Inicio">Inicio</a></li>
+                    <li><a href="#SobreApp">Sobre la app</a></li>
+                    <li><a href="#contacto">Contáctanos</a></li>
+                    <li><a href="">Soporte</a></li>
+                    <li><a href="" class="BotonInicioSesion">Iniciar Sesión</a></li>
+                </ul>
+            </nav>
+            
+            <div class="PortadaPrincipal" id="Inicio">
+                <!--TextoPrincipal-->
+                <div class="TextoPrincipal">
+                    <h1>Conectamos voluntarios y ONGs</h1>
+                    <p>Únete a campañas solidarias y ayuda a generar un impacto real desde tu comunidad.</p>
+                    <a href="#" class="BotonUnirse">Únete ahora</a>
+                </div>
+            </div>
+
+            <div class="SobreApp" id="SobreApp">
+                <h2>Conectando corazones solidarios</h2>
+                <p>
+                    Nuestra aplicación facilita la conexión entre ONGs y voluntarios. 
+                    Las organizaciones pueden publicar campañas solidarias, y los voluntarios 
+                    pueden descubrir oportunidades para unirse y marcar la diferencia.
+                </p>
+            </div>
+
+            <div class="SeccionBeneficios">
+                <h2>Beneficios</h2>
+
+            <div class="Beneficios">
+
+                <div class="BeneficioONG">
+                    <h3>Para ONGs</h3>
+                    <p>Publica campañas, gestiona voluntarios y amplía tu alcance.</p>
+                </div>
+
+                <div class="BeneficioVoluntario">
+                    <h3>Para voluntarios</h3>
+                    <p>Encuentra causas afines y colabora con un solo clic.</p>
+                </div>
+
+                <div class="BeneficioComunidad">
+                    <h3>Comunidad</h3>
+                    <p>Forma parte de una red solidaria en constante crecimiento.</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="SeccionContacto" id="contacto">
+                <h2>Contáctanos</h2>
+                <p>
+                    ¿Tienes dudas o quieres colaborar con nosotros? ¡Déjanos un mensaje y te responderemos pronto!
+                </p>
+                <form class="FormularioContacto">
+                    <div class="CampoFormulario">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" name="correo" placeholder="Tu correo electrónico" required>
+                    </div>
+                    
+                    <div class="CampoFormulario">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+                    
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+    </body>
+</html>
