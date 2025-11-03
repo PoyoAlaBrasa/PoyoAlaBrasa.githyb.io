@@ -1,5 +1,6 @@
 html, body {
 
+    scroll-behavior: smooth;
     height: 100%;
     margin: 0%;
     padding: 0%;
@@ -7,7 +8,7 @@ html, body {
 
 body {
 
-    background-color: black;
+    background-color: white;
 }
 
 .Encabezado {
@@ -19,6 +20,7 @@ body {
     justify-content: space-between;
     padding: 0 20px;
     background-color: #FFC40D;
+    z-index: 100;
 }
 
 @font-face {
@@ -53,6 +55,7 @@ body {
     font-family: 'Righteous';
     color: #11454F;
     font-size: 36px;
+    transform: translateX(100px);
 }
 
 .Menu-Horizontal {
@@ -101,7 +104,7 @@ body {
     max-width: 100px;
     max-height: 100px;
     padding: 10px 10px;
-    padding-left: 100px;
+    transform: translateX(100px);
 }
 
 .Logo img {
@@ -109,3 +112,253 @@ body {
     max-width: 80px;
     max-height: 80px;
 }
+
+.PortadaPrincipal {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.4), 
+        rgba(0, 0, 0, 0.4)
+    ),
+    url(Resources/voluntariado.webp);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+    font-family: 'Montserrat';
+}
+
+.TextoPrincipal {
+
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    font-family: 'Montserrat';
+}
+
+.TextoPrincipal h1 {
+
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.TextoPrincipal p {
+
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.BotonUnirse {
+
+    display: inline-block;
+    background-color:#11454F ;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-top: 50px;
+    
+}
+
+.BotonUnirse:hover {
+
+    background-color:#207283 ;
+    transform: scale(1.1);
+}
+
+.ImagenPrincipal {
+
+    overflow: hidden;
+}
+
+.SobreApp {
+    background-color: white;
+    color: #11454F;
+    text-align: center;
+    padding: 80px 20px;
+    font-family: 'Montserrat';
+}
+
+.SobreApp h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #11454F;
+}
+
+.SobreApp p {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.Beneficios {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.SeccionBeneficios {
+
+    font-family: 'Montserrat';
+    text-align: center;
+    color: #11454F;
+}
+
+.SeccionBeneficios h2 {
+
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.BeneficioONG, .BeneficioVoluntario, .BeneficioComunidad {
+    
+    position: relative;
+    background-color: #FFC40D;
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    transition: transform 0.3s ease;
+    overflow: visible;
+    z-index: 1;
+}
+
+.BeneficioONG:hover,
+.BeneficioVoluntario:hover,
+.BeneficioComunidad:hover {
+    transform: translateY(-20px);
+}
+
+/* Imagen oculta inicialmente */
+.BeneficioONG::after,
+.BeneficioVoluntario::after,
+.BeneficioComunidad::after {
+    content: "";
+    position: absolute;
+    top: 100%; /* justo debajo de la tarjeta */
+    left: 0;
+    width: 100%;
+    height: 0; /* empieza invisible */
+    background-size: cover;
+    background-position: center;
+    border-radius: 0 0 20px 20px;
+    opacity: 0;
+    transition: all 0.5s ease;
+    z-index: -1;
+}
+
+/* Imágenes distintas */
+.BeneficioONG::after {
+    background-image: url('Resources/BeneficioONG.jpg');
+}
+
+.BeneficioVoluntario::after {
+    background-image: url('Resources/BeneficioVoluntario.jpg');
+}
+
+.BeneficioComunidad::after {
+    background-image: url('Resources/BeneficioComunidad.jpg');
+}
+
+/* Al hacer hover, la imagen se despliega hacia abajo */
+.BeneficioONG:hover::after,
+.BeneficioVoluntario:hover::after,
+.BeneficioComunidad:hover::after {
+    height: 800px; /* la imagen "sale" hacia abajo */
+    opacity: 1;
+}
+
+.SeccionContacto {
+    background-color: white;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: 'Montserrat';
+    color: #11454F;
+    width: 100%;
+    justify-items: center;
+}
+
+.SeccionContacto h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.SeccionContacto p {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    font-size: 1.1em;
+    
+}
+
+.FormularioContacto {
+    min-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.CampoFormulario {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1000px;
+    align-items: center;
+}
+
+.CampoFormulario label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #11454F;
+    font-size: 1em;
+}
+
+.CampoFormulario input,
+.CampoFormulario textarea {
+    background-color: rgb(8, 142, 142);
+    padding: 14px 16px;
+    border: 2px solid #FFC40D;
+    border-radius: 10px;
+    font-family: 'Montserrat';
+    font-size: 1em;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fff;
+    margin-bottom: 20px;
+    width: 500px;
+}
+
+.CampoFormulario input:focus,
+.CampoFormulario textarea:focus {
+    border-color: #11454F;
+    box-shadow: 0 0 8px rgba(17, 69, 79, 0.3);
+}
+
+.FormularioContacto button {
+    background-color: #11454F;
+    color: white;
+    border: none;
+    padding: 15px 50px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: auto;
+    align-self: center;
+}
+
+.FormularioContacto button:hover {
+    background-color: #207283;
+    transform: translateY(-2px);
+}
+
